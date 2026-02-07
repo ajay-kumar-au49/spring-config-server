@@ -1,0 +1,5 @@
+microservices:
+  payment-service:
+    endpoints:
+      endpoint:
+        uri : http://FPAYMENT-SERVICE/payments/doPayment
